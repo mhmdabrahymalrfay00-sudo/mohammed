@@ -1,0 +1,11 @@
+#ملفات النضام 
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+#عدادت المحرر وبيات التطوير 
+.vscode/
+.idea/
+
+
